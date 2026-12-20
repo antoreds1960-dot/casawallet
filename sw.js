@@ -2,7 +2,7 @@
    - Offline: l'app si apre anche senza rete.
    - Aggiornamenti: la pagina viene sempre cercata prima in rete; la copia salvata serve solo se non c'è connessione.
    - Notifiche: un tocco sulla notifica riporta in primo piano l'app. */
-const VERSIONE_CACHE = 'casawallet-v1';
+const VERSIONE_CACHE = 'casawallet-v2';
 const FILE_BASE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (e) {
